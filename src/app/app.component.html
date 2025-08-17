@@ -1,0 +1,35 @@
+<h1>Let's learn Angular and JavaScript!</h1>
+<p>Check the console. We are observing the mouse clicks.</p>
+
+<hello></hello>
+
+<!-- 
+<button (click)="onStart()">Start</button>
+<button (click)="onClear()">Clear</button> 
+-->
+
+<div *ngFor="let result of results">
+  {{ result }}
+</div>
+
+<div>
+  <h2>Working with const and readonly values</h2>
+
+  <fieldset>
+    <legend>Readonly Values:</legend>
+    Original Readonly value: {{ fooRO }}
+    <br />
+    Message: {{ roMessage }}
+  </fieldset>
+  <fieldset>
+    <legend>Const Values:</legend>
+    <div>
+      FooOne is a const. it is declared as a class member like this:<br />
+      <code>readonly fooOne = {{ '{' }} one: '1' {{ '}' }} as const;</code>
+    </div>
+
+    Const value: {{ fooOne.one }}
+    <br />
+    Message: <span>{{ constMessage }}</span>
+  </fieldset>
+</div>
